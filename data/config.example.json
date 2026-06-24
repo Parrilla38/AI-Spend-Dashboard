@@ -1,0 +1,5 @@
+{
+  "claudeProjectsDir": "~/.claude/projects",
+  "codexSessionsDir": "~/.codex/sessions",
+  "codexArchivedDir": "~/.codex/archived_sessions"
+}

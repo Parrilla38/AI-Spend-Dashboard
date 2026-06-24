@@ -1,0 +1,44 @@
+{
+  "claude-opus-4-8": {
+    "provider": "anthropic",
+    "input": 15,
+    "output": 75,
+    "cacheWrite": 18.75,
+    "cacheRead": 1.5
+  },
+  "claude-opus-*": {
+    "provider": "anthropic",
+    "input": 15,
+    "output": 75,
+    "cacheWrite": 18.75,
+    "cacheRead": 1.5
+  },
+  "claude-sonnet-*": {
+    "provider": "anthropic",
+    "input": 3,
+    "output": 15,
+    "cacheWrite": 3.75,
+    "cacheRead": 0.3
+  },
+  "claude-haiku-*": {
+    "provider": "anthropic",
+    "input": 1,
+    "output": 5,
+    "cacheWrite": 1.25,
+    "cacheRead": 0.1
+  },
+  "gpt-5": {
+    "provider": "openai",
+    "input": 1.25,
+    "output": 10,
+    "cacheRead": 0.125,
+    "cacheWrite": 0
+  },
+  "codex": {
+    "provider": "openai",
+    "input": 1.25,
+    "output": 10,
+    "cacheRead": 0.125,
+    "cacheWrite": 0
+  }
+}

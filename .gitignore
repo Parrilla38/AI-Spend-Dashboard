@@ -1,0 +1,12 @@
+node_modules/
+.next/
+out/
+data/usage.sqlite
+data/usage.sqlite-*
+data/config.json
+dashboard-*.png
+npm-debug.log*
+PLAN.md
+.agents/
+.codex/
+diseño.webp
